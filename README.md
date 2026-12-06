@@ -1,56 +1,41 @@
-# Welcome to your Expo app 👋
+# Campus Cafe Menu
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## About the Project
+Campus Cafe Menu is a mobile application developed using React Native and Expo as part of the Mobile Application Development assignment.
 
-## Get started
+The application displays a cafe menu with different food items.
 
-1. Install dependencies
+## Features
+- Displays Campus Cafe menu.
+- Shows food items using reusable MenuCard component.
+- Uses FlatList to display menu items.
+- Simple and user-friendly interface.
+- Built with React Native components.
 
-   ```bash
-   npm install
-   ```
+## Technologies Used
+- React Native
+- Expo
+- JavaScript
+- TypeScript
+- Visual Studio Code
 
-2. Start the app
+## Project Structure
+- `src/app` – Application screens and layout.
+- `src/components` – Reusable components.
+- `MenuCard.js` – Menu item card component.
 
-   ```bash
-   npx expo start
-   ```
+## How to Run
 
-In the output, you'll find options to open the app in a
+1. Install dependencies:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   `npm install`
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+2. Start the application:
 
-## Get a fresh project
+   `npx expo start`
 
-When you're ready, run:
+## Submitted By
+Manala Sohail
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Project
+Campus Cafe Menu Assignment
